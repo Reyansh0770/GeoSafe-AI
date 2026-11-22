@@ -106,6 +106,15 @@ export const DistrictMap: React.FC<DistrictMapProps> = ({
     ? zones.filter((z) => z.properties.hazard_label?.toLowerCase() === hazardFilter.toLowerCase())
     : zones;
 
+  const cartoApiKey = (import.meta.env.VITE_CARTO_API_KEY || '').trim();
+  const tileUrl = cartoApiKey
+    ? `https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png?api_key=${cartoApiKey}`
+    : 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}';
+
+  const tileAttribution = cartoApiKey
+    ? '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+    : '&copy; <a href="https://www.esri.com/">Esri</a> &mdash; Esri, DeLorme, NAVTEQ';
+
   return (
     <div className={`relative w-full ${heightClass} rounded-xl overflow-hidden border border-border shadow-2xl`}>
       <MapContainer
@@ -116,10 +125,10 @@ export const DistrictMap: React.FC<DistrictMapProps> = ({
       >
         <MapBoundsController boundaryGeojson={boundaryGeojson} />
 
-        {/* Dark theme OpenStreetMap CartoDB Tiles */}
+        {/* Dark Theme Base Map Layer (CARTO with key or ESRI Dark Canvas fallback) */}
         <TileLayer
-          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
-          url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
+          attribution={tileAttribution}
+          url={tileUrl}
           maxZoom={18}
         />
 
