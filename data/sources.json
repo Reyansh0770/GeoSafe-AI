@@ -1,0 +1,88 @@
+{
+  "district": "Dehradun",
+  "state": "Uttarakhand",
+  "country": "India",
+  "data_mode": "demo",
+  "grid_resolution_meters": 500,
+  "last_updated": "2026-11-22",
+  "sources": [
+    {
+      "id": "district_boundary",
+      "name": "geoBoundaries / OpenStreetMap Administrative Boundary - Dehradun",
+      "category": "Administrative Boundary",
+      "provider": "geoBoundaries (Runfola et al.) & OpenStreetMap contributors",
+      "url": "https://www.geoboundaries.org/",
+      "license": "ODbL / CC BY 4.0",
+      "spatial_resolution": "Vector polygon (Level 2 District)",
+      "crs": "EPSG:4326 (WGS84) & EPSG:32644 (UTM Zone 44N)",
+      "description": "Official administrative boundary for Dehradun district, Uttarakhand, defining spatial clipping extent and spatial grid frame."
+    },
+    {
+      "id": "elevation_dem",
+      "name": "NASA Shuttle Radar Topography Mission (SRTM) / Copernicus DEM GLO-30",
+      "category": "Topography & Geomorphology",
+      "provider": "NASA JPL / USGS / ESA",
+      "url": "https://cmr.earthdata.nasa.gov/",
+      "license": "Public Domain / CC0",
+      "spatial_resolution": "30m native DEM, resampled to 500m centroid cells",
+      "crs": "EPSG:4326",
+      "description": "Digital elevation model used to derive elevation (m), slope (degrees), aspect, and terrain ruggedness index (TRI)."
+    },
+    {
+      "id": "landslide_inventory",
+      "name": "Geological Survey of India (GSI) National Landslide Susceptibility Mapping / ISRO Landslide Atlas of India",
+      "category": "Hazard Inventory & Susceptibility",
+      "provider": "Geological Survey of India (Bhusanket) & NRSC / ISRO",
+      "url": "https://bhukosh.gsi.gov.in/",
+      "license": "Government Open Data License - India (GODL)",
+      "spatial_resolution": "Spatial point & polygon landslide occurrences (Uttarakhand Himalayas)",
+      "crs": "EPSG:4326",
+      "description": "Validated landslide inventory points and susceptibility polygon labels along the Mussoorie-Chakrata-Kalsi-Rishikesh mountain corridor."
+    },
+    {
+      "id": "rainfall_chirps",
+      "name": "Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS)",
+      "category": "Hydrometeorology",
+      "provider": "UC Santa Barbara Climate Hazards Center & USGS",
+      "url": "https://www.chc.ucsb.edu/data/chirps",
+      "license": "Public Domain",
+      "spatial_resolution": "0.05° (~5 km), downscaled/interpolated to 500m grid cells",
+      "crs": "EPSG:4326",
+      "description": "Historical 30-year monsoon seasonal cumulative precipitation and extreme 5-day antecedent rainfall values in mm."
+    },
+    {
+      "id": "population_worldpop",
+      "name": "WorldPop Unconstrained Gridded Population Count (India)",
+      "category": "Demographics & Exposure",
+      "provider": "WorldPop, University of Southampton",
+      "url": "https://www.worldpop.org/",
+      "license": "CC BY 4.0",
+      "spatial_resolution": "100m raster aggregated to 500m planning units",
+      "crs": "EPSG:4326",
+      "description": "High-resolution dasymetric human population counts calibrated with Census of India block totals for vulnerable habitation estimation."
+    },
+    {
+      "id": "land_cover_esa",
+      "name": "ESA WorldCover 10m v200",
+      "category": "Land Use / Land Cover",
+      "provider": "European Space Agency (ESA)",
+      "url": "https://esa-worldcover.org/",
+      "license": "CC BY 4.0",
+      "spatial_resolution": "10m raster mapped to dominant category per 500m cell",
+      "crs": "EPSG:4326",
+      "description": "Global land cover mapped into Tree Cover/Forest, Cropland, Built-up/Settlement, Bare/Sparse vegetation, and Water bodies."
+    },
+    {
+      "id": "infrastructure_osm",
+      "name": "OpenStreetMap Infrastructure Network (Roads, Waterways, Facilities)",
+      "category": "Infrastructure Accessibility & Essential Services",
+      "provider": "OpenStreetMap Contributors",
+      "url": "https://www.openstreetmap.org/",
+      "license": "Open Database License (ODbL)",
+      "spatial_resolution": "Vector lines and points",
+      "crs": "EPSG:4326",
+      "description": "Primary/secondary/tertiary road networks (distance to road), perennial rivers/streams (distance to river), and emergency shelter candidate facilities."
+    }
+  ],
+  "disclaimer": "GeoSafe AI is an academic decision-support prototype developed for Smart India Hackathon 2026 (PS: SIH26191). Predictions and relocation proposals represent mathematical optimization and ML classifications based on documented models and assumptions, and do not constitute certified civil defence evacuation orders."
+}

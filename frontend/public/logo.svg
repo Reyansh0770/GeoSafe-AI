@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <linearGradient id="terrainGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Shield Boundary -->
+  <path d="M50 8 L82 22 V50 C82 70 68 86 50 92 C32 86 18 70 18 50 V22 Z" 
+        stroke="url(#shieldGrad)" stroke-width="4" fill="#0B132B" />
+        
+  <!-- Contour / Terrain Triangles inside shield -->
+  <path d="M26 62 L42 42 L56 56 L68 38 L76 50 C72 68 62 80 50 86 C39 80 30 71 26 62 Z" 
+        fill="url(#terrainGrad)" />
+        
+  <!-- Contour terrain lines -->
+  <path d="M28 54 Q42 46 54 52 T74 46" stroke="#06B6D4" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.8" />
+  <path d="M34 66 Q46 58 58 64 T68 60" stroke="#14B8A6" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7" />
+
+  <!-- Center Geo Pin with radar pulse -->
+  <circle cx="50" cy="38" r="6" fill="#F43F5E" />
+  <circle cx="50" cy="38" r="10" stroke="#F43F5E" stroke-width="1.5" stroke-dasharray="2 2" opacity="0.6" />
+</svg>

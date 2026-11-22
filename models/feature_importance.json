@@ -1,0 +1,62 @@
+[
+  {
+    "feature": "slope",
+    "rf_importance": 0.3963,
+    "dt_importance": 0.5,
+    "category": "Terrain / Slope"
+  },
+  {
+    "feature": "elevation",
+    "rf_importance": 0.1875,
+    "dt_importance": 0.0,
+    "category": "Terrain / Slope"
+  },
+  {
+    "feature": "terrain_ruggedness",
+    "rf_importance": 0.1594,
+    "dt_importance": 0.5,
+    "category": "Terrain / Slope"
+  },
+  {
+    "feature": "rainfall",
+    "rf_importance": 0.1075,
+    "dt_importance": 0.0,
+    "category": "Hydrometeorology"
+  },
+  {
+    "feature": "distance_to_road",
+    "rf_importance": 0.0681,
+    "dt_importance": 0.0,
+    "category": "Infrastructure / Land Cover"
+  },
+  {
+    "feature": "land_cover_Sparse / Bare Rock",
+    "rf_importance": 0.0286,
+    "dt_importance": 0.0,
+    "category": "Infrastructure / Land Cover"
+  },
+  {
+    "feature": "land_cover_Cropland / Agriculture",
+    "rf_importance": 0.025,
+    "dt_importance": 0.0,
+    "category": "Infrastructure / Land Cover"
+  },
+  {
+    "feature": "distance_to_river",
+    "rf_importance": 0.0166,
+    "dt_importance": 0.0,
+    "category": "Hydrometeorology"
+  },
+  {
+    "feature": "land_cover_Forest / Tree Cover",
+    "rf_importance": 0.009,
+    "dt_importance": 0.0,
+    "category": "Infrastructure / Land Cover"
+  },
+  {
+    "feature": "land_cover_Built-up Urban",
+    "rf_importance": 0.0021,
+    "dt_importance": 0.0,
+    "category": "Infrastructure / Land Cover"
+  }
+]

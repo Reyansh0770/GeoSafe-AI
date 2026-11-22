@@ -1,0 +1,189 @@
+{
+  "model_name": "Random Forest Hazard Susceptibility Classifier",
+  "comparison_model_name": "Decision Tree Baseline Classifier",
+  "spatial_evaluation_methodology": "Spatial Block Holdout (Evaluated on unseen geographical block 'BLOCK_CENTRAL_VALLEY')",
+  "train_samples": 211,
+  "test_samples": 170,
+  "class_distribution_train": {
+    "High": 158,
+    "Low": 49,
+    "Moderate": 4
+  },
+  "class_distribution_test": {
+    "High": 65,
+    "Moderate": 62,
+    "Low": 43
+  },
+  "random_forest": {
+    "accuracy": 0.9294,
+    "precision_macro": 0.9374,
+    "recall_macro": 0.9367,
+    "macro_f1": 0.9369,
+    "weighted_f1": 0.9294,
+    "red_zone_f1": 0.9091,
+    "red_zone_precision": 0.8955,
+    "red_zone_recall": 0.9231,
+    "classes": [
+      "High",
+      "Moderate",
+      "Low"
+    ],
+    "confusion_matrix": [
+      [
+        60,
+        5,
+        0
+      ],
+      [
+        7,
+        55,
+        0
+      ],
+      [
+        0,
+        0,
+        43
+      ]
+    ],
+    "per_class_report": {
+      "High": {
+        "precision": 0.8955,
+        "recall": 0.9231,
+        "f1_score": 0.9091,
+        "support": 65
+      },
+      "Moderate": {
+        "precision": 0.9167,
+        "recall": 0.8871,
+        "f1_score": 0.9016,
+        "support": 62
+      },
+      "Low": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 43
+      }
+    }
+  },
+  "decision_tree": {
+    "accuracy": 0.9,
+    "precision_macro": 0.9223,
+    "recall_macro": 0.9091,
+    "macro_f1": 0.9093,
+    "weighted_f1": 0.8987,
+    "red_zone_f1": 0.8811,
+    "red_zone_precision": 0.8077,
+    "red_zone_recall": 0.9692,
+    "classes": [
+      "High",
+      "Moderate",
+      "Low"
+    ],
+    "confusion_matrix": [
+      [
+        63,
+        2,
+        0
+      ],
+      [
+        15,
+        47,
+        0
+      ],
+      [
+        0,
+        0,
+        43
+      ]
+    ],
+    "per_class_report": {
+      "High": {
+        "precision": 0.8077,
+        "recall": 0.9692,
+        "f1_score": 0.8811,
+        "support": 65
+      },
+      "Moderate": {
+        "precision": 0.9592,
+        "recall": 0.7581,
+        "f1_score": 0.8468,
+        "support": 62
+      },
+      "Low": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 43
+      }
+    }
+  },
+  "feature_importances": [
+    {
+      "feature": "slope",
+      "rf_importance": 0.3963,
+      "dt_importance": 0.5,
+      "category": "Terrain / Slope"
+    },
+    {
+      "feature": "elevation",
+      "rf_importance": 0.1875,
+      "dt_importance": 0.0,
+      "category": "Terrain / Slope"
+    },
+    {
+      "feature": "terrain_ruggedness",
+      "rf_importance": 0.1594,
+      "dt_importance": 0.5,
+      "category": "Terrain / Slope"
+    },
+    {
+      "feature": "rainfall",
+      "rf_importance": 0.1075,
+      "dt_importance": 0.0,
+      "category": "Hydrometeorology"
+    },
+    {
+      "feature": "distance_to_road",
+      "rf_importance": 0.0681,
+      "dt_importance": 0.0,
+      "category": "Infrastructure / Land Cover"
+    },
+    {
+      "feature": "land_cover_Sparse / Bare Rock",
+      "rf_importance": 0.0286,
+      "dt_importance": 0.0,
+      "category": "Infrastructure / Land Cover"
+    },
+    {
+      "feature": "land_cover_Cropland / Agriculture",
+      "rf_importance": 0.025,
+      "dt_importance": 0.0,
+      "category": "Infrastructure / Land Cover"
+    },
+    {
+      "feature": "distance_to_river",
+      "rf_importance": 0.0166,
+      "dt_importance": 0.0,
+      "category": "Hydrometeorology"
+    },
+    {
+      "feature": "land_cover_Forest / Tree Cover",
+      "rf_importance": 0.009,
+      "dt_importance": 0.0,
+      "category": "Infrastructure / Land Cover"
+    },
+    {
+      "feature": "land_cover_Built-up Urban",
+      "rf_importance": 0.0021,
+      "dt_importance": 0.0,
+      "category": "Infrastructure / Land Cover"
+    }
+  ],
+  "model_hyperparameters": {
+    "n_estimators": 120,
+    "max_depth": 9,
+    "class_weight": "balanced",
+    "random_state": 42
+  }
+}
