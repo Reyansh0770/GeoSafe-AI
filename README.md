@@ -2,7 +2,7 @@
 
 > **Project Topic:** Intelligent Identification of Hazard-Based Red Zones, Carrying Capacity Assessment, and Immediate Relocation Needs for Vulnerable Habitations  
 > **Problem Statement ID:** SIH26191 | **Ministry:** Ministry of Home Affairs | **Group:** G4  
-> **Pilot District:** Dehradun, Uttarakhand, India (~500m grid resolution)
+> **Pilot District:** Dehradun, Uttarakhand, India (~450m grid resolution)
 
 ---
 
