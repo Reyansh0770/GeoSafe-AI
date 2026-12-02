@@ -97,6 +97,27 @@ html.light .leaflet-control-zoom a:hover {
 }
 
 /* Light mode compatibility for pages with dark-only utility classes */
+html.light main .text-white {
+  color: #0F172A;
+}
+
+html.light main [class*="bg-cyan-600"],
+html.light main [class*="bg-cyan-500"],
+html.light main [class*="bg-rose-600"],
+html.light main [class*="bg-emerald-600"],
+html.light main [class*="bg-blue-600"],
+html.light main [class*="bg-indigo-600"],
+html.light main [class*="bg-amber-600"] {
+  color: #FFFFFF;
+}
+
+html.light main [class*="bg-cyan-600"] .text-white,
+html.light main [class*="bg-rose-600"] .text-white,
+html.light main [class*="bg-emerald-600"] .text-white,
+html.light main [class*="bg-blue-600"] .text-white {
+  color: #FFFFFF;
+}
+
 html.light main .text-gray-100,
 html.light main .text-gray-200 {
   color: #0F172A;
@@ -106,17 +127,82 @@ html.light main .text-gray-300 {
   color: #334155;
 }
 
-html.light main .text-gray-400 {
+html.light main .text-gray-400,
+html.light main .text-gray-500 {
   color: #64748B;
 }
 
-html.light main .bg-\[\#0B1120\],
-html.light main .bg-\[\#090E1A\],
-html.light main .bg-\[\#0D1322\],
-html.light main .bg-\[\#0E1526\] {
+html.light main [class*="bg-[#0B1120]"],
+html.light main [class*="bg-[#090E1A]"],
+html.light main [class*="bg-[#0D1322]"],
+html.light main [class*="bg-[#0E1526]"],
+html.light main [class*="bg-[#111827]"],
+html.light main [class*="bg-[#131D31]"],
+html.light main .bg-gray-900,
+html.light main .bg-gray-800 {
   background-color: #F8FAFC;
 }
 
-html.light main .border-\[\#1F293D\] {
+html.light main [class*="bg-cyan-950"] {
+  background-color: #ECFEFF;
+}
+html.light main [class*="bg-blue-950"] {
+  background-color: #EFF6FF;
+}
+html.light main [class*="bg-emerald-950"] {
+  background-color: #ECFDF5;
+}
+html.light main [class*="bg-amber-950"],
+html.light main [class*="bg-amber-900"] {
+  background-color: #FFFBEB;
+}
+html.light main [class*="bg-rose-950"],
+html.light main [class*="bg-rose-900"],
+html.light main [class*="bg-red-950"],
+html.light main [class*="bg-red-900"] {
+  background-color: #FEF2F2;
+}
+html.light main [class*="bg-orange-950"],
+html.light main [class*="bg-orange-900"] {
+  background-color: #FFF7ED;
+}
+
+html.light main .text-cyan-300,
+html.light main .text-cyan-400 {
+  color: #0E7490;
+}
+html.light main .text-teal-300,
+html.light main .text-teal-400 {
+  color: #0F766E;
+}
+html.light main .text-blue-300,
+html.light main .text-blue-400 {
+  color: #1D4ED8;
+}
+html.light main .text-emerald-300,
+html.light main .text-emerald-400 {
+  color: #047857;
+}
+html.light main .text-amber-300,
+html.light main .text-amber-400 {
+  color: #B45309;
+}
+html.light main .text-orange-300,
+html.light main .text-orange-400 {
+  color: #C2410C;
+}
+html.light main .text-rose-300,
+html.light main .text-rose-400,
+html.light main .text-red-300,
+html.light main .text-red-400 {
+  color: #DC2626;
+}
+
+html.light main [class*="border-[#1F293D]"],
+html.light main [class*="border-cyan-900"],
+html.light main [class*="border-cyan-800"],
+html.light main [class*="border-blue-800"],
+html.light main [class*="border-amber-800"],
+html.light main [class*="border-rose-900"] {
   border-color: #CBD5E1;
 }

@@ -280,9 +280,9 @@ export const DistrictMap: React.FC<DistrictMapProps> = ({
       </MapContainer>
 
       {/* Floating Map Legend */}
-      <div className="absolute bottom-4 left-4 z-20 bg-[#0E1526]/90 backdrop-blur border border-border rounded-lg p-3 text-xs shadow-xl space-y-1.5 max-w-xs">
-        <p className="font-semibold text-gray-200 text-[11px] uppercase tracking-wider">Map Legend</p>
-        <div className="grid grid-cols-2 gap-x-3 gap-y-1 text-gray-300">
+      <div className="absolute bottom-4 left-4 z-20 bg-white/95 dark:bg-[#0E1526]/90 backdrop-blur border border-border rounded-lg p-3 text-xs shadow-xl space-y-1.5 max-w-xs">
+        <p className="font-semibold text-slate-800 dark:text-gray-200 text-[11px] uppercase tracking-wider">Map Legend</p>
+        <div className="grid grid-cols-2 gap-x-3 gap-y-1 text-slate-700 dark:text-gray-300">
           <div className="flex items-center space-x-1.5">
             <span className="w-3 h-3 rounded-sm bg-red-500 inline-block"></span>
             <span>High Hazard (Red)</span>
