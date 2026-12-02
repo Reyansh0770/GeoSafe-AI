@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: 'class',
   content: [
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
@@ -7,10 +8,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: '#0B1120', // deep navy
-        surface: '#111827', // charcoal dark surface
-        surfaceHover: '#1F2937',
-        border: '#1F293D',
+        background: 'rgb(var(--color-background) / <alpha-value>)',
+        surface: 'rgb(var(--color-surface) / <alpha-value>)',
+        surfaceHover: 'rgb(var(--color-surface-hover) / <alpha-value>)',
+        border: 'rgb(var(--color-border) / <alpha-value>)',
         cyanAccent: '#06B6D4',
         tealAccent: '#14B8A6',
         hazardRed: '#EF4444',

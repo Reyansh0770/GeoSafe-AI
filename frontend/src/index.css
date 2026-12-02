@@ -2,24 +2,38 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --color-background: 11 17 32;
+  --color-surface: 17 24 39;
+  --color-surface-hover: 31 41 55;
+  --color-border: 31 41 61;
+}
+
+html.light {
+  --color-background: 241 245 249;
+  --color-surface: 255 255 255;
+  --color-surface-hover: 241 245 249;
+  --color-border: 203 213 225;
+}
+
 @layer base {
   body {
-    @apply bg-[#0B1120] text-gray-100 font-sans antialiased;
+    @apply bg-background text-slate-900 dark:text-gray-100 font-sans antialiased transition-colors duration-200;
   }
 }
 
-/* Custom subtle scrollbar for dark UI */
+/* Custom subtle scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #0B1120;
+  background: rgb(var(--color-background));
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #1F293D;
+  background: rgb(var(--color-border));
   border-radius: 3px;
 }
 
@@ -27,10 +41,14 @@
   background: #06B6D4;
 }
 
-/* Leaflet dark theme map enhancements */
+/* Leaflet theme map enhancements */
 .leaflet-container {
   background: #090D16 !important;
   font-family: inherit;
+}
+
+html.light .leaflet-container {
+  background: #E2E8F0 !important;
 }
 
 .leaflet-popup-content-wrapper {
@@ -41,8 +59,19 @@
   box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5) !important;
 }
 
+html.light .leaflet-popup-content-wrapper {
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+  border: 1px solid #CBD5E1 !important;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.15) !important;
+}
+
 .leaflet-popup-tip {
   background: #111827 !important;
+}
+
+html.light .leaflet-popup-tip {
+  background: #FFFFFF !important;
 }
 
 .leaflet-control-zoom a {
@@ -51,7 +80,43 @@
   border-color: #1F293D !important;
 }
 
+html.light .leaflet-control-zoom a {
+  background-color: #FFFFFF !important;
+  color: #1E293B !important;
+  border-color: #CBD5E1 !important;
+}
+
 .leaflet-control-zoom a:hover {
   background-color: #1F2937 !important;
   color: #06B6D4 !important;
+}
+
+html.light .leaflet-control-zoom a:hover {
+  background-color: #F1F5F9 !important;
+  color: #0891B2 !important;
+}
+
+/* Light mode compatibility for pages with dark-only utility classes */
+html.light main .text-gray-100,
+html.light main .text-gray-200 {
+  color: #0F172A;
+}
+
+html.light main .text-gray-300 {
+  color: #334155;
+}
+
+html.light main .text-gray-400 {
+  color: #64748B;
+}
+
+html.light main .bg-\[\#0B1120\],
+html.light main .bg-\[\#090E1A\],
+html.light main .bg-\[\#0D1322\],
+html.light main .bg-\[\#0E1526\] {
+  background-color: #F8FAFC;
+}
+
+html.light main .border-\[\#1F293D\] {
+  border-color: #CBD5E1;
 }
